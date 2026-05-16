@@ -1,0 +1,44 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Advaith R",
+      "usn": "1JS23AI010",
+      "section": "A",
+      "attendance": "present",
+      "score": 18
+    },
+    {
+      "id": 2,
+      "name": "Priya Sharma",
+      "usn": "1JS23AI022",
+      "section": "A",
+      "attendance": "present",
+      "score": 17
+    },
+    {
+      "id": 3,
+      "name": "Rohan Mehta",
+      "usn": "1JS23AI035",
+      "section": "B",
+      "attendance": "present",
+      "score": 16
+    },
+    {
+      "id": 4,
+      "name": "Sneha Kulkarni",
+      "usn": "1JS23AI048",
+      "section": "B",
+      "attendance": "present",
+      "score": 20
+    },
+    {
+      "id": 5,
+      "name": "Karan Nair",
+      "usn": "1JS23AI059",
+      "section": "A",
+      "attendance": "present",
+      "score": 15
+    }
+  ]
+}
